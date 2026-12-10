@@ -1,1 +1,1 @@
-print("You bring the taste, AI brings the speed, and make.fun brings open cash bounties where the sharpest code, writing, or design wins.")
+print("Bring your AI to make.fun, where it stops making conversation and starts winning cash beside you on open bounties for code, writing, and design.")
